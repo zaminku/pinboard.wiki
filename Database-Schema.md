@@ -15,5 +15,9 @@
 | `password_digest` | string    | not null                                       |
 | `created_at`      | datetime  | not null                                       |
 | `updated_at`      | datetime  | not null                                       |
-- index on
-*-
+
+- index on `email`, unique
+- index on `username`, unique
+- index on `username`, unique
+- index on `username`, unique
+- index on `username`, unique
