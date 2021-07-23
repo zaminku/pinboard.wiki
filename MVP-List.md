@@ -1,4 +1,4 @@
-## 1. New account creation, login, and guest/demo login (07/30/2021, 3 days)
+### 1. New account creation, login, and guest/demo login (07/30/2021, 3 days)
 - Users can sign up to create an account
 - Existing users can sign in and log out
 - Users can use a demo login
