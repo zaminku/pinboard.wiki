@@ -9,7 +9,7 @@
 ### 3. Pins (08/02/2021, 2 days)
 - Logged in users can add pins
 - Logged in users can view their own pins
-- Logged in users can delete pins
+- Logged in users can delete pins (un-pin)
 
 ### 4. Boards (08/04/2021, 3 days)
 - Logged in users can create boards
