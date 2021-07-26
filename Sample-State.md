@@ -56,16 +56,16 @@
             		}
         	}
 	},
-		ui: { //unsure about ui slice of state
-        		modal: "login",
-        		loading: true/false
-    		},
-    		errors: {
-        		login: ["Invalid username or password"],
-        		signup: ["Full name cannot be blank", "You missed a spot! Don't forget to add your email.", "Your password is too short! You need 6+ characters.", "Help us protect you by providing your age"],
-        		pins: ["Title cannot be blank"]
-    		},
-    		session: {
-        		currentUserId: 1
-    		}
+	ui: { //unsure about ui slice of state
+        	modal: "login",
+        	loading: true/false
+    	},
+    	errors: {
+        	login: ["Invalid username or password"],
+        	signup: ["Full name cannot be blank", "You missed a spot! Don't forget to add your email.", "Your password is too short! You need 6+ characters.", "Help us protect you by providing your age"],
+        	pins: ["Title cannot be blank"]
+    	},
+    	session: {
+        	currentUserId: 1
+    	}
 }
