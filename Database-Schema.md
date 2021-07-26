@@ -33,6 +33,7 @@
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 
+- `user_id` references `users`
 - index on `user_id`
 - index on `title`
 
@@ -46,6 +47,7 @@
 | `created_at`  | datetime  | not null                                        |
 | `updated_at`  | datetime  | not null                                        | 
 
+- `user_id` references `users`
 - index on `user_id`
 - index on `name` 
 - index on [`user_id`, `name`], unique
@@ -59,6 +61,8 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
+- `pin_id` references `pins`
+- `board_id` references `boards`
 - index on `pin_id`
 - index on `board_id`
 
@@ -70,3 +74,9 @@
 | `follower_id` | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
+- `user_id` references `users`
+- `follower_id` references `users`
+- index on `user_id`
+- index on `follower_id`
+- index on [`user_id`, `follower_id`]
