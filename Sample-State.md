@@ -39,7 +39,7 @@
                			id: 1,
                 		user_id: 1,
                 		title: "Basketball",
-                		pins: [1, 2] (this is not in my schema, is this correct?)
+                		pins: [1, 2] //this is not in my schema, is this correct?
             		},
             		2: {
                 		id: 2,
