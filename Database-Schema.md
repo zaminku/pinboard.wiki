@@ -51,3 +51,10 @@
 - index on [`user_id`, `name`], unique
 
 # `boards_pins`: Joins Table
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `pin_id`     | integer   | not null, indexed, foreign key |
+| `board_id`   | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
