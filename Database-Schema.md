@@ -21,3 +21,14 @@
 - index on `first_name`
 - index on `last_name`
 - index on `session_token`, unique
+
+# `pins`
+|        Column Name | Data Type | Details                        |
+|-------------------:|-----------|--------------------------------|
+| `id`               | integer   | not null, primary key          |
+| `user_id`          | integer   | not null, indexed, foreign key |
+| `title`            | string    | not null, indexed              |
+| `description`      | string    |                                |
+| `destination_link` | string    |                                |
+| `created_at`       | datetime  | not null                       |
+| `updated_at`       | datetime  | not null                       |
