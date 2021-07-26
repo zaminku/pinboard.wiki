@@ -2,7 +2,7 @@
 {
 	entities: {
 		users: {
-				1: {
+		1: {
                     id: 1,
                     email: "bob123@gmail.com",
 					username: "bob123",
