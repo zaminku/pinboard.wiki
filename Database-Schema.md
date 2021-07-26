@@ -23,8 +23,8 @@
 - index on `session_token`, unique
 
 # `pins`
-|     Column Name    | Data Type |             Details            |
-|:------------------:|:---------:|:------------------------------:|
+| Column Name        | Data Type | Details                        |
+|--------------------|-----------|--------------------------------|
 | `id`               | integer   | not null, primary key          |
 | `user_id`          | integer   | not null, indexed, foreign key |
 | `title`            | string    | not null, indexed              |
