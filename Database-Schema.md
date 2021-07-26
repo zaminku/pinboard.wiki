@@ -68,14 +68,13 @@
 - index on [`pin_id`, `board_id`
 
 ## `followings`
-| Column Name   | Data Type | Details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `user_id`     | integer   | not null, indexed, foreign key |
-| `follower_id` | integer   | not null, indexed, foreign key, unique in scope of `user_id`
-|
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
+| Column Name   | Data Type | Details                                                      |
+|---------------|-----------|--------------------------------------------------------------|
+| `id`          | integer   | not null, primary key                                        |
+| `user_id`     | integer   | not null, indexed, foreign key                               |
+| `follower_id` | integer   | not null, indexed, foreign key, unique in scope of `user_id` |
+| `created_at`  | datetime  | not null                                                     |
+| `updated_at`  | datetime  | not null                                                     |
 
 - `user_id` references `users`
 - `follower_id` references `users`
