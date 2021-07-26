@@ -1,4 +1,4 @@
-# `users`
+## `users`
 | Column Name       | Data Type | Details                                        |
 |-------------------|-----------|------------------------------------------------|
 | `id`              | integer   | not null, primary key                          |
@@ -22,7 +22,7 @@
 - index on `last_name`
 - index on `session_token`, unique
 
-# `pins`
+## `pins`
 | Column Name        | Data Type | Details                        |
 |--------------------|-----------|--------------------------------|
 | `id`               | integer   | not null, primary key          |
@@ -36,7 +36,7 @@
 - index on `user_id`
 - index on `title`
 
-# `boards`
+## `boards`
 | Column Name   | Data Type | Details                                         |
 |---------------|-----------|-------------------------------------------------|
 | `id`          | integer   | not null, primary key                          |
@@ -50,7 +50,7 @@
 - index on `name` 
 - index on [`user_id`, `name`], unique
 
-# `boards_pins`: Joins Table
+## `boards_pins`: Joins Table
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
