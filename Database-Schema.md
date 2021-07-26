@@ -32,3 +32,13 @@
 | `destination_link` | string    |                                |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
+
+# `boards`
+| Column Name   | Data Type | Details                                         |
+|---------------|-----------|-------------------------------------------------|
+| `id`          | integer   | not null, primary keyI                          |
+| `user_id`     | integer   | not null, indexed, foreign key                  |
+| `name`        | string    | not null, indexed, unique in scope of `user_id` |
+| `description` | string    | 500 char limit                                  |
+| `created_at`  | datetime  | not null                                        |
+| `updated_at`  | datetime  | not null                                        | 
