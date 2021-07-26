@@ -18,6 +18,6 @@
 
 - index on `email`, unique
 - index on `username`, unique
-- index on `username`, unique
-- index on `username`, unique
-- index on `username`, unique
+- index on `first_name`
+- index on `last_name`
+- index on `session_token`, unique
