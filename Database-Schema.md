@@ -65,6 +65,7 @@
 - `board_id` references `boards`
 - index on `pin_id`
 - index on `board_id`
+-index on [`pin_id`, `board_id`
 
 ## `followings`
 | Column Name   | Data Type | Details                        |
