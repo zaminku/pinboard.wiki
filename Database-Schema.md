@@ -33,6 +33,9 @@
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 
+- index on `user_id`
+- index on `title`
+
 # `boards`
 | Column Name   | Data Type | Details                                         |
 |---------------|-----------|-------------------------------------------------|
@@ -42,3 +45,9 @@
 | `description` | string    | 500 char limit                                  |
 | `created_at`  | datetime  | not null                                        |
 | `updated_at`  | datetime  | not null                                        | 
+
+- index on `user_id`
+- index on `name` 
+- index on [`user_id`, `name`], unique
+
+# `boards_pins`: Joins Table
