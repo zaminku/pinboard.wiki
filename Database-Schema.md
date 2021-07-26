@@ -39,7 +39,7 @@
 # `boards`
 | Column Name   | Data Type | Details                                         |
 |---------------|-----------|-------------------------------------------------|
-| `id`          | integer   | not null, primary keyI                          |
+| `id`          | integer   | not null, primary key                          |
 | `user_id`     | integer   | not null, indexed, foreign key                  |
 | `name`        | string    | not null, indexed, unique in scope of `user_id` |
 | `description` | string    | 500 char limit                                  |
