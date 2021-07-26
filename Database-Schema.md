@@ -6,11 +6,11 @@
 | `username`        | string    | not null, indexed, unique                      |
 | `first_name`      | string    | not null, indexed                              |
 | `last_name`       | string    | not null, indexed                              |
-| `age`             | integer   | not null                                       |
+| `age`             | integer   |                                                |
 | `gender`          | string    | limit 1, inclusion: [male, female, non-binary] |
 | `bio`             | string    | 160 char limit                                 |
 | `language`        | string    | not null                                       |
-| `location`          | string    | not null                                       |
+| `location`        | string    | not null                                       |
 | `session_token`   | string    | not null, indexed, unique                      |
 | `password_digest` | string    | not null                                       |
 | `created_at`      | datetime  | not null                                       |
