@@ -16,3 +16,10 @@
 - `POST /api/boards` - create a board
 - `PATCH /api/boards/:id` - edit a board
 - `DELETE /api/boards/:id` - delete a board
+
+### `pins`
+- `GET /api/users/:user_id/pins - all of a specified user's pins
+- `GET /api/pins/:id` - specific pin
+- `POST /api/pins` - create a pin
+- `PATCH /api/pins/:id` - edit a pin
+- `DELETE /api/pins/:id` - delete a pin
