@@ -11,7 +11,8 @@
 - `DELETE /api/session` - log out
 
 ### `boards`
-- `POST /api/posts` - create a post
-- `GET /api/posts/:post_id` - post show page
-- `PATCH /api/posts/:id` - edit signed in user's own post
-- `DELETE /api/posts/:id` - delete signed in user's own post
+- `GET /api/users/:user_id/boards - all of a specified user's boards
+- `GET /api/boards/:id` - specific board
+- `POST /api/boards` - create a board
+- `PATCH /api/boards/:id` - edit a board
+- `DELETE /api/boards/:id` - delete a board
