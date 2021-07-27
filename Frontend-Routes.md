@@ -1,2 +1,6 @@
 * `/`
-    * `home` 
+    * `Splash`
+
+* `/feed`
+    * `PinIndex`
+        * `PinIndexItem`
