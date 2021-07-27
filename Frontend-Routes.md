@@ -1,5 +1,5 @@
-- `/home`
-   - `Splash`
+* `/home`
+**`Splash`
 
 - `/home`
    - `PinIndex`
