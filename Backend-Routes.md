@@ -4,6 +4,7 @@
 ## API Endpoints
 ### `users`
 - `GET /api/users` - user information of boards and pins
+- `GET /api/users/:id` - specific user's information of boards and pins
 - `POST /api/users` - sign up
 
 ### `session`
