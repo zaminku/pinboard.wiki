@@ -3,7 +3,7 @@
 
 - `/home`
     - `PinIndex`
-      - `PinIndexItem`
+        - `PinIndexItem`
 
 - `/login`
    - `SessionForm`
