@@ -1,6 +1,6 @@
 * `/`
     * `Splash`
-
+*
 * `/feed`
     * `PinIndex`
         * `PinIndexItem`
