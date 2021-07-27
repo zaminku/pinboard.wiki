@@ -1,3 +1,5 @@
+Pinboard, a Pinterest clone, is a social media application that allows users to save and discover information on the internet using images in the form of pinboards.
+ 
 ### 1. New account creation, login, and guest/demo login (07/30/2021, 3 days)
 - Users can sign up to create an account
 - Existing users can log in and log out
