@@ -1,5 +1,9 @@
-- `/`
-   - `home`
+- `/home`
+   - `Splash`
+
+- `/home`
+   - `PinIndex`
+      - `PinIndexItem`
 
 - `/login`
    - `SessionForm`
@@ -8,13 +12,13 @@
    - `SessionForm`
 
 - `/users/:userId`
-   - `ProfileComponent`
-   - `AuthoredPosts`
+   - `Profile`
+   - `BoardIndex`
+      - `BoardShow`
    - `FollowedUser`
-   - `LikedPosts`
 
-- `/posts/new`
-   - `PostForm`
+- `/boards/new`
+   - `BoardForm`
 
 - `/posts/:postId`
    - `PostInfo`
