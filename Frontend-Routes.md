@@ -1,7 +1,7 @@
 * `/`
-  * `Splash`
-  * `LoginForm`
-  * `SignupForm`
+ * `Splash`
+ * `LoginForm`
+ * `SignupForm`
 
 * `/feed`
     * `PinIndex`
