@@ -1,9 +1,9 @@
 * `/home`
     * `Splash`
 
-- `/home`
-    - `PinIndex`
-        - `PinIndexItem`
+* `/home`
+    * `PinIndex`
+        * `PinIndexItem`
 
 - `/login`
    - `SessionForm`
