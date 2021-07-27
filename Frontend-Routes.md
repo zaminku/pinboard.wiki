@@ -2,7 +2,7 @@
     * `Splash`
 
 - `/home`
-   - `PinIndex`
+    - `PinIndex`
       - `PinIndexItem`
 
 - `/login`
