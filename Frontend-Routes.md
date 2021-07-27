@@ -6,10 +6,10 @@
         * `PinIndexItem`
 
 - `/login`
-   - `SessionForm`
+    - `SessionForm`
 
 - `/signup`
-   - `SessionForm`
+    - `SessionForm`
 
 - `/users/:userId`
    - `Profile`
