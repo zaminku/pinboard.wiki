@@ -12,7 +12,7 @@
 - `DELETE /api/session` - log out
 
 ### `boards`
-- `GET /api/users/:user_id/boards - all of a specified user's boards
+- `GET /api/users/:user_id/boards` - all of a specified user's boards
 - `GET /api/boards/:id` - specific board
 - `POST /api/boards` - create a board
 - `PATCH /api/boards/:id` - edit a board
