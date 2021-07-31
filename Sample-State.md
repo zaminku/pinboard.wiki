@@ -9,6 +9,7 @@
                     		firstName: "Bob",
                     		lastName: "Johnson",
                     		bio: "I like basketball",
+                    		pins: [1, 2],
                     		boards: [1]
 				},
                 	2: {
@@ -18,7 +19,8 @@
                     		firstName: "Sally",
                     		lastName: "Clarkson",
                     		bio: "I like cars",
-                    		boards: [2]
+                    		boards: [2],
+                    		pins: [3],
 			}
 		},
         	pins: {
