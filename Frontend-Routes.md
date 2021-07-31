@@ -11,6 +11,7 @@
     * `Profile`
     * `BoardIndex`
         * `BoardIndexItem`
+            * `BoardShow`                
     * `Follows`
 
 * `/boards/:id`
