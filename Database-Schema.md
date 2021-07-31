@@ -34,6 +34,7 @@
 
 - `user_id` references `users`
 - index on `user_id`
+- REMOVE DESTINATION LINK
 
 ## `boards`
 | Column Name   | Data Type | Details                                         |
