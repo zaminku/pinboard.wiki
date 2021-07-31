@@ -8,7 +8,8 @@
 				username: "bob123",
                     		firstName: "Bob",
                     		lastName: "Johnson",
-                    		bio: "I like basketball"
+                    		bio: "I like basketball",
+                    		boards: [1]
 				},
                 	2: {
                     		id: 2,
@@ -16,7 +17,8 @@
 				username: "sally1990",
                     		firstName: "Sally",
                     		lastName: "Clarkson",
-                    		bio: "I like cars"
+                    		bio: "I like cars",
+                    		boards: [2]
 			}
 		},
         	pins: {
