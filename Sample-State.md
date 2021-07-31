@@ -27,17 +27,20 @@
             		1: {
                 		id: 1,
                 		user_id: 1,
-                		title: "Hakeem Olajuwon"
+                		title: "Hakeem Olajuwon",
+                		url: "www.google.com/hakeem.img"
             		}, 
             		2: {
                 		id: 2,
                 		user_id: 1,
-                		title: "Yao Ming"
+                		title: "Yao Ming",
+                		url: "www.google.com/yao_ming.img"
             		},
             		3: {
                 		id: 3,
                 		user_id: 2,
-                		title: "Car Meet"
+                		title: "Car Meet",
+                		url: "www.google.com/car_meet.img"
             		}
        	 	},
         	boards: {
