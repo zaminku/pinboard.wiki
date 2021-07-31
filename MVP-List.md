@@ -23,7 +23,7 @@ Pinboard, a Pinterest clone, is a social media application that allows users to 
 ### 5. Profile (08/06/2021, 2 days)
 - Users' boards and pins will be displayed here
 
-### 6. Discover feed (08/08/2021, 2 days)
-- Users have access to many pins on their home page, which they can pin if they choose to
+### 6. Followers (08/08/2021, 2 days)
+- Users can follow and unfollow other users
 
 ### 7. Production README (08/13/2021, 0.5 days)
