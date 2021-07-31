@@ -24,3 +24,7 @@
 - `POST /api/pins` - create a pin
 - `PATCH /api/pins/:id` - edit a pin
 - `DELETE /api/pins/:id` - delete a pin
+
+### `follows`
+- `POST /api/follows/` - creates a follow
+- `DELETE /api/follows/:id` - deletes the specified one way follow pair
