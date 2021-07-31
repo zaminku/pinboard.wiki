@@ -7,14 +7,16 @@
                     		email: "bob123@gmail.com",
 				username: "bob123",
                     		firstName: "Bob",
-                    		lastName: "Johnson"
+                    		lastName: "Johnson",
+                    		bio: "I like basketball"
 				},
                 	2: {
                     		id: 2,
                     		email: "sally123@gmail.com",
 				username: "sally1990",
                     		firstName: "Sally",
-                    		lastName: "Clarkson"
+                    		lastName: "Clarkson",
+                    		bio: "I like cars"
 			}
 		},
         	pins: {
@@ -39,13 +41,13 @@
                			id: 1,
                 		user_id: 1,
                 		title: "Basketball",
-                		pins: [1, 2] //this is not in my schema, is this correct?
+                		pins: [1, 2] 
             		},
             		2: {
                 		id: 2,
                 		user_id: 2,
                 		title: "Cars",
-                		pins: [3] //this is not in my schema, is this correct to write this?
+                		pins: [3]
             		}
         	},
         	followings: {
@@ -56,7 +58,7 @@
             		}
         	}
 	},
-	ui: { //unsure about ui slice of state
+	ui: { 
         	modal: "login",
         	loading: true/false
     	},
