@@ -8,6 +8,7 @@
 				username: "bob123",
                     		firstName: "Bob",
                     		lastName: "Johnson",
+                		gender: "male",
                     		bio: "I like basketball",
                     		pins: [1, 2],
                     		boards: [1]
@@ -18,6 +19,7 @@
 				username: "sally1990",
                     		firstName: "Sally",
                     		lastName: "Clarkson",
+                		gender: "female",
                     		bio: "I like cars",
                     		boards: [2],
                     		pins: [3],
