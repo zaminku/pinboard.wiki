@@ -5,7 +5,6 @@
 			1: {
                     		id: 1,
                     		email: "bob123@gmail.com",
-				username: "bob123",
                     		firstName: "Bob",
                     		lastName: "Johnson",
                 		gender: "male",
@@ -16,7 +15,6 @@
                 	2: {
                     		id: 2,
                     		email: "sally123@gmail.com",
-				username: "sally1990",
                     		firstName: "Sally",
                     		lastName: "Clarkson",
                 		gender: "female",
