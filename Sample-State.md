@@ -36,14 +36,14 @@
                 		userId: 1,
                 		title: "Yao Ming",
                 		description: "Blocking Shaq",
-                		url: "www.google.com/yao_ming.img"
+                		pinUrl: "www.google.com/yao_ming.img"
             		},
             		3: {
                 		id: 3,
                 		userId: 2,
                 		title: "Car Meet",
                 		description: "Coffee and Cars",
-                		url: "www.google.com/car_meet.img"
+                		pinUrl: "www.google.com/car_meet.img"
             		}
        	 	},
         	boards: {
