@@ -24,7 +24,7 @@
 | `id`               | integer   | not null, primary key          |
 | `user_id`          | integer   | not null, indexed, foreign key |
 | `title`            | string    | not null                       |
-| `description`      | string    |                                |
+| `description`      | text      | 500 char limit                 |
 | `pin_url`          | string    |                                |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
@@ -38,7 +38,7 @@
 | `id`          | integer   | not null, primary key                           |
 | `user_id`     | integer   | not null, indexed, foreign key                  |
 | `name`        | string    | not null, indexed                               |
-| `description` | string    | 500 char limit                                  |
+| `description` | text      | 500 char limit                                  |
 | `created_at`  | datetime  | not null                                        |
 | `updated_at`  | datetime  | not null                                        | 
 
