@@ -25,7 +25,7 @@
 | `user_id`          | integer   | not null, indexed, foreign key |
 | `title`            | string    | not null                       |
 | `description`      | text      | 500 char limit                 |
-| `pin_url`          | string    |                                |
+| `pin_url`          | text      |                                |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 
