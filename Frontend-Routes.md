@@ -30,6 +30,6 @@
     * `PinForm`
 
 * `/pins/:id/edit`
-    * `PinForm`
+    * `PinEditForm`
 
 
