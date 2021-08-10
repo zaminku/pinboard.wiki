@@ -76,6 +76,7 @@
         	login: ["Invalid username or password"],
         	signup: ["Full name cannot be blank", "You missed a spot! Don't forget to add your email.", "Your password is too short! You need 6+ characters.", "Help us protect you by providing your age"],
         	pins: ["Title cannot be blank", "Photo must be attached"]
+        	boards: []
     	},
     	session: {
         	currentUserId: 1
